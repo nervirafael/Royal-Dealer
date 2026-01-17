@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élite Motors | Concesionario de Autos de Lujo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-spinner">
+            <div class="spinner-circle"></div>
+            <div class="spinner-circle"></div>
+            <div class="spinner-circle"></div>
+        </div>
+    </div>
+
+    <!-- Header Premium -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-contact">
+                        <span><i class="fas fa-phone"></i> +1 (888) ELITE-888</span>
+                        <span><i class="fas fa-clock"></i> Lun-Vie: 9:00 AM - 8:00 PM</span>
+                    </div>
+                    <div class="header-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <div class="logo">
+                        <i class="fas fa-crown"></i>
+                        <div class="logo-text">
+                            <span class="logo-main">ÉLITE</span>
+                            <span class="logo-sub">MOTORS</span>
+                        </div>
+                    </div>
+                    
+                    <nav class="main-nav">
+                        <ul>
+                            <li><a href="#home" class="nav-link active">Inicio</a></li>
+                            <li><a href="#inventory" class="nav-link">Inventario</a></li>
+                            <li><a href="#services" class="nav-link">Servicios</a></li>
+                            <li><a href="#about" class="nav-link">Nosotros</a></li>
+                            <li><a href="#contact" class="nav-link">Contacto</a></li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="header-actions">
+                        <button class="icon-btn search-btn" id="searchBtn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <button class="icon-btn login-btn" id="loginBtn">
+                            <i class="fas fa-user"></i>
+                            <span class="btn-text">Acceso</span>
+                        </button>
+                        <button class="mobile-menu-btn" id="mobileMenuBtn">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section con Slider -->
+    <section class="hero-slider" id="home">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1518609878373-06d740f60d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')">
+                <div class="container">
+                    <div class="slide-content animate__animated animate__fadeInUp">
+                        <span class="slide-subtitle">NUEVO INGRESO</span>
+                        <h1 class="slide-title">Lamborghini <span class="text-gold">Urus</span></h1>
+                        <p class="slide-description">El SUV superdeportivo definitivo. Potencia, lujo y rendimiento en su máxima expresión.</p>
+                        <div class="slide-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 650 HP</span>
+                            <span><i class="fas fa-bolt"></i> 3.6s 0-100 km/h</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 305 km/h</span>
+                        </div>
+                        <div class="slide-actions">
+                            <a href="#inventory" class="btn btn-primary">
+                                <span>Ver Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <span>Agendar Prueba</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')">
+                <div class="container">
+                    <div class="slide-content">
+                        <span class="slide-subtitle">COLECCIÓN EXCLUSIVA</span>
+                        <h1 class="slide-title">Mercedes-Benz <span class="text-gold">Clase S</span></h1>
+                        <p class="slide-description">La definición del lujo automotriz. Tecnología de vanguardia y confort incomparable.</p>
+                        <div class="slide-features">
+                            <span><i class="fas fa-cogs"></i> V8 Biturbo</span>
+                            <span><i class="fas fa-chair"></i> Asientos Masajeadores</span>
+                            <span><i class="fas fa-display"></i> Pantallas OLED</span>
+                        </div>
+                        <div class="slide-actions">
+                            <a href="#inventory" class="btn btn-primary">
+                                <span>Ver Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <span>Agendar Prueba</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')">
+                <div class="container">
+                    <div class="slide-content">
+                        <span class="slide-subtitle">EDICIÓN LIMITADA</span>
+                        <h1 class="slide-title">Rolls-Royce <span class="text-gold">Phantom</span></h1>
+                        <p class="slide-description">La cúspide del lujo automotriz. Solo 25 unidades disponibles mundialmente.</p>
+                        <div class="slide-features">
+                            <span><i class="fas fa-gem"></i> Edición Diamante</span>
+                            <span><i class="fas fa-palette"></i> Personalización Total</span>
+                            <span><i class="fas fa-star"></i> Chófer Privado</span>
+                        </div>
+                        <div class="slide-actions">
+                            <a href="#inventory" class="btn btn-primary">
+                                <span>Ver Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <span>Solicitar Info</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-arrow prev-arrow">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <button class="slider-arrow next-arrow">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="150">0</h3>
+                        <p class="stat-label">Vehículos en Stock</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="28">0</h3>
+                        <p class="stat-label">Años de Experiencia</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="45">0</h3>
+                        <p class="stat-label">Países Servidos</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="1200">0</h3>
+                        <p class="stat-label">Clientes Satisfechos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventario Destacado -->
+    <section class="inventory-section" id="inventory">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">COLECCIÓN</span>
+                <h2 class="section-title">Vehículos <span class="text-gold">Destacados</span></h2>
+                <p class="section-description">Descubre nuestra selección exclusiva de los vehículos más codiciados del mundo.</p>
+            </div>
+            
+            <div class="inventory-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="suv">SUV</button>
+                <button class="filter-btn" data-filter="sport">Deportivos</button>
+                <button class="filter-btn" data-filter="sedan">Sedanes</button>
+                <button class="filter-btn" data-filter="limited">Ediciones Limitadas</button>
+            </div>
+            
+            <div class="inventory-grid">
+                <!-- Vehículo 1 -->
+                <div class="vehicle-card" data-category="suv">
+                    <div class="vehicle-media">
+                        <div class="vehicle-badge">NUEVO</div>
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Lamborghini Urus">
+                        </div>
+                        <div class="vehicle-overlay">
+                            <button class="quick-view-btn" data-vehicle="1">
+                                <i class="fas fa-eye"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <div class="vehicle-header">
+                            <h3 class="vehicle-title">Lamborghini Urus</h3>
+                            <span class="vehicle-year">2024</span>
+                        </div>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 650 HP</span>
+                            <span><i class="fas fa-bolt"></i> 3.6s</span>
+                            <span><i class="fas fa-gas-pump"></i> Híbrido</span>
+                        </div>
+                        <div class="vehicle-footer">
+                            <div class="vehicle-price">
+                                <span class="price-amount">$350,000</span>
+                                <span class="price-label">USD</span>
+                            </div>
+                            <button class="btn btn-sm" onclick="openModal('vehicle1')">
+                                <span>Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vehículo 2 -->
+                <div class="vehicle-card" data-category="sedan">
+                    <div class="vehicle-media">
+                        <div class="vehicle-badge bestseller">MÁS VENDIDO</div>
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Mercedes S-Class">
+                        </div>
+                        <div class="vehicle-overlay">
+                            <button class="quick-view-btn" data-vehicle="2">
+                                <i class="fas fa-eye"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <div class="vehicle-header">
+                            <h3 class="vehicle-title">Mercedes-Maybach S680</h3>
+                            <span class="vehicle-year">2024</span>
+                        </div>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 621 HP</span>
+                            <span><i class="fas fa-cogs"></i> V12</span>
+                            <span><i class="fas fa-chair"></i> Lounge</span>
+                        </div>
+                        <div class="vehicle-footer">
+                            <div class="vehicle-price">
+                                <span class="price-amount">$225,000</span>
+                                <span class="price-label">USD</span>
+                            </div>
+                            <button class="btn btn-sm" onclick="openModal('vehicle2')">
+                                <span>Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vehículo 3 -->
+                <div class="vehicle-card" data-category="sport">
+                    <div class="vehicle-media">
+                        <div class="vehicle-badge">ÚLTIMA UNIDAD</div>
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Porsche 911 Turbo S">
+                        </div>
+                        <div class="vehicle-overlay">
+                            <button class="quick-view-btn" data-vehicle="3">
+                                <i class="fas fa-eye"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <div class="vehicle-header">
+                            <h3 class="vehicle-title">Porsche 911 Turbo S</h3>
+                            <span class="vehicle-year">2024</span>
+                        </div>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 640 HP</span>
+                            <span><i class="fas fa-bolt"></i> 2.7s</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 330 km/h</span>
+                        </div>
+                        <div class="vehicle-footer">
+                            <div class="vehicle-price">
+                                <span class="price-amount">$275,000</span>
+                                <span class="price-label">USD</span>
+                            </div>
+                            <button class="btn btn-sm" onclick="openModal('vehicle3')">
+                                <span>Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vehículo 4 -->
+                <div class="vehicle-card" data-category="limited">
+                    <div class="vehicle-media">
+                        <div class="vehicle-badge exclusive">EXCLUSIVO</div>
+                        <div class="vehicle-image">
+                            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Ferrari SF90 Stradale">
+                        </div>
+                        <div class="vehicle-overlay">
+                            <button class="quick-view-btn" data-vehicle="4">
+                                <i class="fas fa-eye"></i> Vista Rápida
+                            </button>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <div class="vehicle-header">
+                            <h3 class="vehicle-title">Ferrari SF90 Stradale</h3>
+                            <span class="vehicle-year">2024</span>
+                        </div>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 1000 HP</span>
+                            <span><i class="fas fa-bolt"></i> 2.5s</span>
+                            <span><i class="fas fa-plug"></i> Híbrido</span>
+                        </div>
+                        <div class="vehicle-footer">
+                            <div class="vehicle-price">
+                                <span class="price-amount">$625,000</span>
+                                <span class="price-label">USD</span>
+                            </div>
+                            <button class="btn btn-sm" onclick="openModal('vehicle4')">
+                                <span>Detalles</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-60">
+                <a href="#inventory" class="btn btn-outline btn-large">
+                    <span>Ver Inventario Completo</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Premium -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">EXPERIENCIA</span>
+                <h2 class="section-title">Servicios <span class="text-gold">Premium</span></h2>
+                <p class="section-description">Ofrecemos una experiencia de compra y mantenimiento sin igual para clientes exigentes.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="service-title">Compra Discreta</h3>
+                    <p class="service-description">Proceso de compra confidencial y personalizado para clientes de alto perfil.</p>
+                    <a href="#contact" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="service-title">Entrega Mundial</h3>
+                    <p class="service-description">Transporte puerta a puerta a cualquier ubicación del mundo con seguro total.</p>
+                    <a href="#contact" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title">Personalización</h3>
+                    <p class="service-description">Desde colores exclusivos hasta interiores a medida con materiales de lujo.</p>
+                    <a href="#contact" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3 class="service-title">Servicio Concierge</h3>
+                    <p class="service-description">Asistencia personal 24/7 para mantenimiento, trámites y necesidades especiales.</p>
+                    <a href="#contact" class="service-link">Más información <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo para Elevar tu Experiencia de Conducción?</h2>
+                <p class="cta-description">Programa una prueba de manejo privada o consulta sobre financiamiento exclusivo.</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <span>Contactar Asesor</span>
+                        <i class="fas fa-calendar-check"></i>
+                    </a>
+                    <a href="tel:+18883543888" class="btn btn-outline btn-large">
+                        <span>Llamar Ahora</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-subtitle">CONTACTO</span>
+                        <h2 class="section-title">Programa tu <span class="text-gold">Visita</span></h2>
+                        <p class="section-description">Nuestros asesores están listos para ofrecerte una experiencia personalizada.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Showroom Principal</h4>
+                                <p>Rodeo Drive 888, Beverly Hills, CA 90210</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+1 (888) ELITE-888</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@elitemotors.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horarios</h4>
+                                <p>Lun-Vie: 9:00 AM - 8:00 PM</p>
+                                <p>Sáb: 10:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <h3 class="form-title">Solicitar Información</h3>
+                        
+                        <div class="form-group">
+                            <label for="name">Nombre Completo *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono *</label>
+                                <input type="tel" id="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="interest">Vehículo de Interés</label>
+                            <select id="interest">
+                                <option value="">Seleccionar vehículo</option>
+                                <option value="urus">Lamborghini Urus</option>
+                                <option value="maybach">Mercedes-Maybach</option>
+                                <option value="porsche">Porsche 911</option>
+                                <option value="ferrari">Ferrari SF90</option>
+                                <option value="other">Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" rows="4" placeholder="Cuéntanos sobre tus necesidades..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Enviar Solicitud</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-crown"></i>
+                        <div class="logo-text">
+                            <span class="logo-main">ÉLITE</span>
+                            <span class="logo-sub">MOTORS</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">El destino definitivo para los amantes del lujo automotriz desde 1996.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#inventory">Inventario</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Compra Discreta</a></li>
+                        <li><a href="#services">Financiamiento</a></li>
+                        <li><a href="#services">Personalización</a></li>
+                        <li><a href="#services">Mantenimiento</a></li>
+                        <li><a href="#services">Garantía Extendida</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Recibe información exclusiva sobre nuevos ingresos y eventos privados.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit" class="btn btn-sm">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2024 Élite Motors. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLoginModal">&times;</button>
+            
+            <div class="login-container">
+                <div class="login-header">
+                    <div class="login-icon">
+                        <i class="fas fa-user-lock"></i>
+                    </div>
+                    <h2 class="login-title">Acceso Exclusivo</h2>
+                    <p class="login-subtitle">Área reservada para clientes y socios</p>
+                </div>
+                
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" placeholder="usuario@ejemplo.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="loginPassword">Contraseña</label>
+                        <div class="password-input">
+                            <input type="password" id="loginPassword" placeholder="••••••••" required>
+                            <button type="button" class="password-toggle">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox">
+                            <span>Recordar sesión</span>
+                        </label>
+                        <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Ingresar</span>
+                        <i class="fas fa-arrow-right-to-bracket"></i>
+                    </button>
+                    
+                    <div class="login-divider">
+                        <span>o</span>
+                    </div>
+                    
+                    <button type="button" class="btn btn-outline btn-full">
+                        <i class="fas fa-user-plus"></i>
+                        <span>Solicitar Acceso</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" id="closeQuickView">&times;</button>
+            <div id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
