@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoyalDealer - Venta de Autos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header y navegación -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                <h1>Royal<span>Dealer</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="catalog.html"><i class="fas fa-car"></i> Catálogo</a></li>
+                    <li><a href="services.html"><i class="fas fa-tools"></i> Servicios</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sección hero (banner principal) -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Encuentra el auto de tus sueños</h2>
+                <p>Tenemos la mejor selección de autos nuevos y usados con garantía y financiamiento disponible.</p>
+                <a href="catalog.html" class="btn">Ver catálogo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de características -->
+    <section class="features">
+        <div class="container">
+            <h2>¿Por qué elegirnos?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Garantía Incluida</h3>
+                    <p>Todos nuestros vehículos incluyen garantía por 1 año.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Financiamiento</h3>
+                    <p>Ofrecemos planes de financiamiento flexibles a tu medida.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-car-side"></i>
+                    <h3>Prueba de Manejo</h3>
+                    <p>Agenda una prueba de manejo sin compromiso.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-history"></i>
+                    <h3>Historial Verificado</h3>
+                    <p>Todos nuestros autos usados tienen historial verificado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de autos destacados -->
+    <section class="highlighted-cars">
+        <div class="container">
+            <h2>Autos Destacados</h2>
+            <div class="cars-grid">
+                <div class="car-card">
+                    <div class="car-image" style="background-color: #f0f0f0; height: 180px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-car" style="font-size: 80px; color: #3498db;"></i>
+                    </div>
+                    <div class="car-info">
+                        <h3>Toyota Corolla 2022</h3>
+                        <p><i class="fas fa-gas-pump"></i> Híbrido | <i class="fas fa-cogs"></i> Automático</p>
+                        <p class="price">$24,500</p>
+                        <a href="catalog.html" class="btn-small">Ver detalles</a>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image" style="background-color: #f0f0f0; height: 180px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-car" style="font-size: 80px; color: #e74c3c;"></i>
+                    </div>
+                    <div class="car-info">
+                        <h3>Ford Mustang 2021</h3>
+                        <p><i class="fas fa-gas-pump"></i> Gasolina | <i class="fas fa-cogs"></i> Manual</p>
+                        <p class="price">$32,800</p>
+                        <a href="catalog.html" class="btn-small">Ver detalles</a>
+                    </div>
+                </div>
+                <div class="car-card">
+                    <div class="car-image" style="background-color: #f0f0f0; height: 180px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-car" style="font-size: 80px; color: #2ecc71;"></i>
+                    </div>
+                    <div class="car-info">
+                        <h3>Honda Civic 2023</h3>
+                        <p><i class="fas fa-gas-pump"></i> Gasolina | <i class="fas fa-cogs"></i> Automático</p>
+                        <p class="price">$22,900</p>
+                        <a href="catalog.html" class="btn-small">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-car"></i>
+                        <h2>Auto<span>Dealer</span></h2>
+                    </div>
+                    <p>Tu concesionario de confianza con más de 10 años en el mercado.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@autodealer.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horarios</h3>
+                    <p>Lunes a Viernes: 9:00 - 19:00</p>
+                    <p>Sábados: 9:00 - 15:00</p>
+                    <p>Domingos: Cerrado</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoDealer. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

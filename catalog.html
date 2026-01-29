@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - AutoDealer</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="imagenes/Logos Lavadero de Autos Simple Negro.png"></i>
+                <h1>Auto<span>Dealer</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="catalog.html" class="active"><i class="fas fa-car"></i> Catálogo</a></li>
+                    <li><a href="services.html"><i class="fas fa-tools"></i> Servicios</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                     <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 80px 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Nuestro Catálogo de Autos</h2>
+                <p>Explora nuestra amplia selección de vehículos nuevos y usados.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="catalog">
+        <div class="container">
+            <div class="catalog-controls">
+                <div class="filter-section">
+                    <h3>Filtrar por:</h3>
+                    <div class="filters">
+                        <button class="filter-btn active" data-filter="all">Todos</button>
+                        <button class="filter-btn" data-filter="new">Nuevos</button>
+                        <button class="filter-btn" data-filter="used">Usados</button>
+                        <button class="filter-btn" data-filter="suv">SUV</button>
+                        <button class="filter-btn" data-filter="sedan">Sedán</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="catalog-grid">
+                <!-- Los coches se cargarán dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-car"></i>
+                        <h2>Auto<span>Dealer</span></h2>
+                    </div>
+                    <p>Tu concesionario de confianza con más de 10 años en el mercado.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@autodealer.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horarios</h3>
+                    <p>Lunes a Viernes: 9:00 - 19:00</p>
+                    <p>Sábados: 9:00 - 15:00</p>
+                    <p>Domingos: Cerrado</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2023</span> AutoDealer. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
